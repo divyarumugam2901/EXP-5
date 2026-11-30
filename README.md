@@ -1,142 +1,63 @@
-# EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
+# EXP-5
+EXP. NO. 5. 		ZENER DIODE CHARACTERISTICS AND ZENER AS VOLTAGE REGULATOR
 
-| **Name:** | | **Reg. No.:** | |
-|---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+AIM
+. To find the Zener Break down voltage regulation condition.
 
----
+APPARATUS:
 
-## AIM
+S.No	Name of the Apparatus	Range	Quantity
+1	Zener Diode (IN 4735A)		1
+2	Resistors	1KΩ, 10KΩ	1
+3	Regulated Power Supply	(0-30)V DC	1
+4	Bread Board		1
+5	Digital Ammeter	(0-200)mA	1
+6	Digital Voltmeter	(0-20)V DC	1
+7	Connecting Wires	As Required	
 
-To study the Zener diode as a voltage regulator and to obtain its line regulation and load regulation characteristics.
+CIRCUIT DIAGRAM:
+LINE REGULATION:
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/fb1b0d2a-3d77-4c1d-8db3-8b72c8881593" />
+<img width="859" height="471" alt="image" src="https://github.com/user-attachments/assets/53fabbec-c3a3-41ff-a244-09fc5dc671da" />
 
-## APPARATUS REQUIRED
+LOAD REGULATION:
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/d8b9c1a5-0dd1-4eb1-aaaf-4ddbf9583fcb" />
+<img width="847" height="470" alt="image" src="https://github.com/user-attachments/assets/e71cab0a-76f7-4704-95ec-8381daad5d25" />
 
-| S. No. | Name of the apparatus | Range | Quantity |
-|:---:|:---:|:---:|:---:|
-| 1 | Zener diode | 1N4735A | 1 |
-| 2 | Resistors | 1 kΩ, 10 kΩ | 1 each |
-| 3 | Regulated power supply | (0–30) V DC | 1 |
-| 4 | Breadboard | — | 1 |
-| 5 | Digital ammeter | (0–200) mA | 1 |
-| 6 | Digital voltmeter | (0–20) V DC | 1 |
-| 7 | Decade resistance box (load RL) | — | 1 |
-| 8 | Connecting wires | — | As required |
-| 9 | Simulation software | Proteus Design Suite | 1 |
+THEORY:
+	
+A zener diode is heavily doped p-n junction diode, specially made to operate in the break down region. A p-n junction diode normally does not conduct when reverse biased. But if the reverse bias is increased, at a particular voltage it starts conducting heavily. This voltage is called Break down Voltage. High current through the diode can permanently damage the device To avoid high current, we connect a resistor in series with zener diode. Once the diode starts conducting it maintains almost constant voltage across the terminals what ever may be the current through it, i.e., it has very low dynamic resistance. It is used in voltage regulators.
 
-## THEORY
+PROCEDURE:
 
-A Zener diode is a heavily doped p-n junction diode, specially made to operate in the breakdown region. When reverse biased beyond a particular voltage, called the Zener breakdown voltage (Vz), it starts conducting heavily. Once it conducts, it maintains an almost constant voltage across its terminals whatever the current through it, i.e. it has a very low dynamic resistance. A series resistor Rs is connected to limit the current, since a high current can permanently damage the device.
+1. Connections are made as per the circuit diagram.
+2. The Regulated power supply voltage is increased in steps.
+3. The voltage across the diode (Vz.) remains almost constant although the current through the diode increases. This voltage serves as reference voltage.
+4. The zener current (lz), and the zener voltage (Vz.) are observed and then noted in the tabular form.
+4. A graph is plotted between zener current (Iz) on y-axis and zener voltage (Vz) on x-axis.
+OBSERVATIONS:
 
-In a Zener voltage regulator, the Zener diode is connected in reverse bias in parallel with the load, and the series resistor Rs is connected between the supply and the load. Any change in input voltage or load current changes the Zener current, while the output voltage across the load stays nearly constant at Vz.
+LINE REGULATION: 
+<img width="1600" height="1196" alt="image" src="https://github.com/user-attachments/assets/01d860a1-9002-41ec-9a41-ffc42bc05f77" />
 
-**Line regulation:** the ability of the regulator to keep the output voltage constant when the input voltage varies, with the load kept constant.
+LOAD REGULATION:
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/1ca12e56-f858-4498-8a79-6a12c5229316" />
 
-**Load regulation:** the ability of the regulator to keep the output voltage constant when the load resistance (load current) varies, with the input voltage kept constant.
 
-## PRECAUTIONS
+REGULATION CHARACTERISTICS:
 
-1. While doing the experiment, do not exceed the ratings of the Zener diode; this may damage the diode.
-2. Connect the voltmeter and ammeter in correct polarities as shown in the circuit diagram.
-3. Do not switch ON the power supply unless the circuit connections have been checked as per the circuit diagram.
+V-I & REGULATION CHARACTERISTICS:
+LINE REGULATION: 
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/cdc696ef-d943-4774-a937-fb2180786091" />
 
-## PROCEDURE
+LOAD REGULATION:
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/cf85ed93-9afa-4058-9769-b030b34cb837" />
 
-### A. Line regulation
+PRECAUTIONS:
 
-1. Connections are made as per the line regulation circuit diagram, with a fixed load resistance RL.
-2. Vary the regulated power supply (input) voltage Vin in steps.
-3. For each input voltage, note the output voltage Vo across the load and tabulate the readings.
-4. Plot a graph of input voltage Vin (x-axis) versus output voltage Vo (y-axis).
+1. While doing the experiment do not exceed the ratings of the zener diode. This may lead to damage the diode.
+2. Connect voltmeter and Ammeter in correct polarities as shown in the circuit diagram.
 
-### B. Load regulation
-
-1. Connections are made as per the load regulation circuit diagram.
-2. Set the input voltage Vin to a constant value above the Zener voltage.
-3. Note the no-load output voltage VNL with the load disconnected.
-4. Connect the load and vary the load resistance RL in steps; note the output voltage Vo for each value and tabulate the readings.
-5. Plot a graph of load resistance RL (x-axis) versus output voltage Vo (y-axis).
-
-## CIRCUIT DIAGRAM
-
-### A. Line regulation
-
-*[ Insert the line regulation circuit diagram here ]*
-
-**Figure 1:** Zener voltage regulator – line regulation
-
-### B. Load regulation
-
-*[ Insert the load regulation circuit diagram here ]*
-
-**Figure 2:** Zener voltage regulator – load regulation
-
-## SIMULATION USING PROTEUS
-
-Build the Zener regulator circuit in Proteus using the 1N4735A, the series resistor and the load. Vary the input voltage (line regulation) and the load resistance (load regulation), and paste screenshots showing the meter readings.
-
-### A. Line regulation – simulation
-
-*[ Paste the Proteus line regulation simulation screenshot here ]*
-
-**Figure 3:** Proteus simulation – line regulation
-
-### B. Load regulation – simulation
-
-*[ Paste the Proteus load regulation simulation screenshot here ]*
-
-**Figure 4:** Proteus simulation – load regulation
-
-## TABULATION
-
-### A. Line regulation (RL = ________ Ω, constant)
-
-| S. No. | Input voltage Vin (V) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-
-### B. Load regulation (Vin = ________ V, constant; VNL = ________ V)
-
-| S. No. | Load resistance RL (Ω) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-
-## FORMULAE
-
-- **% Line regulation = (ΔVo / ΔVin) × 100**
-- **% Load regulation = (VNL − VFL) / VFL × 100**
-- **Series resistance Rs = (Vin − Vz) / (Iz + IL)**
-
-ΔVo – change in output voltage; ΔVin – change in input voltage; VNL – no-load output voltage; VFL – full-load output voltage; Vz – Zener voltage; Iz – Zener current; IL – load current.
-
-## MODEL GRAPH
-
-### A. Line regulation (Vin vs Vo)
-
-*[ Paste / draw the line regulation graph here ]*
-
-**Figure 5:** Line regulation characteristics
-
-### B. Load regulation (RL vs Vo)
-
-*[ Paste / draw the load regulation graph here ]*
-
-**Figure 6:** Load regulation characteristics
-
-## RESULT
-
-Thus, the Zener diode was used as a voltage regulator, and its line regulation and load regulation characteristics were obtained.
+3. Do not switch ON the power supply unless you have checked the circuit connections as per the circuit diagram.
+RESULT:
+The Characteristics of Zener Break Diode Voltage Regulation from the Characteristics are Observed.
